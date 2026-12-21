@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local databases & generated outputs
+*.db
+*.sqlite
+*.sqlite3
+triaged_output.csv
+
+# Build & editor artifacts
+dist/
+build/
+.vite/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
